@@ -2,10 +2,10 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
-        <p className="hero-subtitle">ЗНАЙОМТЕСЯ, МИ</p>
+        <p className="hero-subtitle">ЗНАЙОМТЕСЯ</p>
         <br />
         <h1>
-          TEAM <span>10</span>
+          OUR <span>TEAM</span>
         </h1>
         <br />
         <p className="hero-description">

@@ -2,6 +2,8 @@ import Header from "./components/Header";
 import "./App.css";
 import About from "./components/About";
 import Contacts from "./components/Contacts";
+import TeamMeeting from "./components/TeamMeeting";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -10,7 +12,9 @@ function App() {
       <Hero />
       <Team />
       <About />
+      <TeamMeeting />
       <Contacts />
+      <Footer />
     </>
   );
 }

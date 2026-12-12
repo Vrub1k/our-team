@@ -1,4 +1,4 @@
-function TeamMember({ name, role, description, photo, onClick }) {
+function TeamMember({ name, description, photo, onClick }) {
   return (
     <article
       className="team-member"

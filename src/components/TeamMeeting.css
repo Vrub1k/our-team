@@ -1,0 +1,60 @@
+.team-meeting {
+  padding: 80px 20px;
+  background: #111827;
+  color: #ffffff;
+}
+
+.team-meeting-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.team-meeting h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.team-meeting-subtitle {
+  font-size: 17px;
+  color: #777187;
+  margin-bottom: 40px;
+}
+
+.team-meeting-image {
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(45, 35, 75, 0.12);
+  background-color: #e9e5f2;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+
+.team-meeting-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .team-meeting {
+    padding: 55px 15px;
+  }
+
+  .team-meeting h2 {
+    font-size: 26px;
+  }
+
+  .team-meeting-subtitle {
+    font-size: 15px;
+    margin-bottom: 25px;
+  }
+
+  .team-meeting-image {
+    border-radius: 14px;
+  }
+}
