@@ -18,7 +18,6 @@ function TeamMember({ name, role, description, photo, onClick }) {
 
       <div className="member-info">
         <h3>{name}</h3>
-        <p className="member-role">{role}</p>
         <p className="member-description">{description}</p>
       </div>
     </article>

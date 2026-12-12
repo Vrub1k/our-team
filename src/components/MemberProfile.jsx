@@ -13,7 +13,7 @@ function MemberProfile({ member, onBack }) {
 
           <div>
             <h2>{member.name}</h2>
-            <p>Учасник команди TEAM 10</p>
+            {/* <p>Учасник команди TEAM 10</p> */}
           </div>
         </div>
 
